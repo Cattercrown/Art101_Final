@@ -55,14 +55,14 @@ $("#target").on("click", function () {
         return;
     }
 
-    if (bugsLeft > 0 && taskNum == gloves_num) {
+    else if (bugsLeft > 0 && taskNum == gloves_num) {
         $(".bug").last().remove();
         bugsLeft = bugsLeft - 1;
         $("#result").text("Beetles left on potato: " + bugsLeft);
     }
 
 
-    if (bugsLeft == 0) {
+    else if (bugsLeft == 0) {
         glovesActive = false;
         $("#item-Gloves").removeClass("active bouncing");
         $("#result").text("All beetles are gone! Great job!");
@@ -134,7 +134,7 @@ $("#target").on("drop", function (event) {
     // Compare the saved ID with the expected item.
     if (draggedId == expectedItemId1 && taskNum == watering_can_num) {
         // .text(...) replaces the text inside #result.
-        $("#result").text("You've watered the Potato!");
+        $("#result").text("You've watered the Potato! Now let's remove the beetles!");
         $(".modal-footer").text("Task: Complete!");
         taskNum = taskNum + 1;
         watering_can_num = watering_can_num + 3;

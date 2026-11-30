@@ -15,9 +15,8 @@
     <p>Follow Farmer Bunny's instructions to care for the potato.</p>
 
     <div id="items">
-        <!-- draggable lets the browser start dragging this element. -->
         <div id="item-WateringCan" class="item" draggable="true">
-            <img src="watering-can.png">
+            <img src="watering-can.png" draggable="true">
         </div>
 
         <div id="item-Rake" class="item" draggable="true">
@@ -27,12 +26,14 @@
         <div id="item-Gloves" class="item" draggable="false">
             <img src="gloves_placeholder.jpg" draggable="false">
         </div>
-        
+
     </div>
 
     <div id="target">
         <img src="potato.png">
+        <img id="tilted-can" src="watering-can_active.png">
     </div>
+
 
     <!-- Modal content -->
     <div class="modal-content">
@@ -52,10 +53,10 @@
     </div>
 
     <div id="farmer">
-        <!-- draggable lets the browser start dragging this element. -->
         <div id="farm-Bunny" class="bunny" draggable="false">
             <img src="jooody.jpeg">
-
+        </div>
+    </div>
 </body>
 
 </html>

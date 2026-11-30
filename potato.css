@@ -186,8 +186,10 @@ img[src="jooody.jpeg"] {
   position: relative;
   width: 250px;
   margin: 0 auto;
+  display: block;
   cursor: pointer;
 }
+
 
 #target:active {
   transform: scale(0.95);
@@ -216,4 +218,28 @@ img[src="jooody.jpeg"] {
   background-color: #d4edda;
   box-shadow: 0 0 12px #5cb85c;
   transform: scale(1.08);
+}
+
+#tilted-can {
+  display: none;
+  position: absolute;
+  top: -30px;
+  left: -40px;
+  width: 120px;
+  height: auto;
+  pointer-events: none;
+  z-index: 10;
+}
+
+@keyframes itemBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px); 
+  }
+}
+
+.bouncing {
+  animation: itemBounce 0.5s infinite ease-in-out;
 }

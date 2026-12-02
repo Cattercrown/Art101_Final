@@ -55,7 +55,7 @@ $("#target").on("click", function () {
         return;
     }
 
-    else if (bugsLeft > 0 && taskNum == gloves_num) {
+    else if (bugsLeft > 0 & taskNum == gloves_num) {
         $(".bug").last().remove();
         bugsLeft = bugsLeft - 1;
         $("#result").text("Beetles left on potato: " + bugsLeft);
@@ -103,7 +103,6 @@ $("#target").on("drop", function (event) {
     $("#target").removeClass("drag-over");
     $("#tilted-can").hide();
 });
-
 
 // While an item is over the target, jQuery passes in the event details.
 $("#target").on("dragover", function (event) {

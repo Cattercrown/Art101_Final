@@ -134,7 +134,7 @@ $("#target").on("drop", function (event) {
     // Compare the saved ID with the expected item.
     if (draggedId == expectedItemId1 && taskNum == watering_can_num) {
         // .text(...) replaces the text inside #result.
-        $("#result").text("You've watered the Potato! Now let's remove the beetles!");
+        $("#result").text("You've watered the Potato! Now let's rake the soil!");
         $(".modal-footer").text("Task: Complete!");
         taskNum = taskNum + 1;
         watering_can_num = watering_can_num + 3;

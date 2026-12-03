@@ -243,3 +243,19 @@ img[src="jooody.jpeg"] {
 .bouncing {
   animation: itemBounce 0.5s infinite ease-in-out;
 }
+
+#green-button {
+  background-color: #04AA6D;
+  
+}
+
+
+#green-button:hover {
+   background-color: #449d44;
+}
+
+
+body.green-screen {
+   background: #5cb85c !important;
+}
+

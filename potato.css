@@ -73,9 +73,6 @@ img[src="glove.png"] {
   margin-right: auto;
 }
 
-<<<<<<< HEAD
-#result { min-height: 48px; }
-=======
 #result {
   min-height: 48px;
 }
@@ -92,7 +89,6 @@ img[src="glove.png"] {
   width: 75%;
   margin: 0;
 }
->>>>>>> e85e7910658951dbe1c78f0988dfe5cd715a6ded
 
 
 img[src="bunnyfarmer.png"] {
@@ -262,4 +258,12 @@ img[src="bunnyfarmer.png"] {
 
 body.green-screen {
    background: #5cb85c !important;
+}
+
+body.watered {
+  background-image: url("potato_farm_watered.png");
+}
+
+body.tilled {
+  background-image: url("potato_farm_tilled.png");
 }

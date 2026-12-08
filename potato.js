@@ -8,6 +8,7 @@ tiltedWateringCan.src = "watering-can_active.png";
 let draggedId = "";
 
 let taskNum = 0;
+let taskComplete = [3, 6, 9, 12];
 let dayCount = 0;
 
 let dayCycle = ["Day 1", "Night 1", "Day 2", "Night 2", "Day 3", "Night 3"];
@@ -159,18 +160,20 @@ $("#target").on("drop", function (event) {
     else {
         $("#result").text("This item does not match. Try another.");
     }
-
+    
+    // day count doesn't work but resetting values does work
     // if all tasks done
-    if (taskNum == 3) {
+    if (taskNum == taskComplete) {
         // continue to next day
         dayCount = dayCount + 1;
+        dayText = dayCount[dayCycle];
+        $("#day-button").html(dayText);
 
         // reset to default values
-        taskNum = 0;
+        
         watering_can_num = 0;
         rake_num = 1;
         gloves_num = 2;
-
 
 
     }
